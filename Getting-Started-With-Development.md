@@ -23,8 +23,14 @@ This guide teaches you how to get started as a developer of the Fuck You Telecom
 1. Edit your local copy of the repository, then copy the changes to the server and manually test if they work.
 1. After manual testing, submit a pull request to this repository. We'll review your request as soon as we can.
 
+## Don't break things
+
+1. Unfortunately, the server can be, um, fragile. As long as you keep your edits to `/var/www/fuconfig/`, everything should be fine - we can always roll back changes you make thanks to the magic of Git. Changes outside that directory can be much harder to fix. Please only edit that directory! (Or your home directory.)
+
 # FAQ
 
+* Where can I go to ask questions or get help?
+  * Our Discord server! Join it!
 * What language is the GUI written in?
   * PHP.
 * What's the history of the GUI?
