@@ -2,16 +2,26 @@ This guide teaches you how to get started as a developer of the Fuck You Telecom
 
 # The Steps
 
-* Install [Git](https://git-scm.com/downloads), which we use to manage versions of the GUI over time.
-* Install [Tailscale](https://tailscale.com/download), which we use to connect to FUT's server.
-* Install [Discord](https://discord.com/download), which we use to talk to each other about development stuff. Ask a member of FUT for an invite link to join our super kewl discord club.
-* Install some way to edit and run PHP projects. For example, you could install [Visual Studio Code](https://code.visualstudio.com/download) and then some extensions for PHP.
+## Install shit
 
-* Ask Dale for access to the Tailscale network, then connect to it.
-* Verify that you're properly connected to the server by going to http://fuconfig.fuckyou/ in your browser. The GUI should appear.
-* Ask Dale for SSH access to the server, then SSH into it.
+1. Install [Git](https://git-scm.com/downloads), which we use to manage versions of the GUI over time.
+1. Install [Tailscale](https://tailscale.com/download), which we use to connect to FUT's server.
+1. Install [Discord](https://discord.com/download), which we use to talk to each other about development stuff. Ask a member of FUT for an invite link to join our super kewl discord club.
+1. Install an editor that's good for PHP projects. For example, you could install [Visual Studio Code](https://code.visualstudio.com/download) and then some extensions for PHP.
 
-* Navigate to `/var/www/fuconfig/`. This is where the live code for the GUI lives! If you edit files here, your changes will be visible at http://fuconfig.fuckyou/ almost immediately.
+## Get access to the server
+
+1. Ask Dale for access to the Tailscale network, then connect to it.
+1. Verify that you're properly connected to the server by going to http://fuconfig.fuckyou/ in your browser. The GUI should appear.
+1. Ask Dale for SSH access to the server, then SSH into it.
+1. Navigate to `/var/www/fuconfig/`. This is where the live code for the GUI lives! If you edit files here, your changes will be visible at http://fuconfig.fuckyou/ almost immediately.
+
+## Find out what work to do
+
+1. Go to the Issues tab of this GitHub repository.
+1. Look for an issue that you'd like to do.
+1. Edit your local copy of the repository, then copy the changes to the server and manually test if they work.
+1. After manual testing, submit a pull request to this repository. We'll review your request as soon as we can.
 
 # FAQ
 
